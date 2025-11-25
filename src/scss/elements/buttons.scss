@@ -1,0 +1,137 @@
+@use '../foundations/variables' as *;
+@use '../foundations/functions' as *;
+@use '../foundations/mixins' as *;
+
+// Bouton primaire
+.btn-primary {
+  padding: rem(12) rem(24);
+  font-size: rem(14);
+  font-weight: 600;
+  border: none;
+  border-radius: rem(6);
+  background-color: $primary-color;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  text-transform: uppercase;
+  letter-spacing: rem(1);
+
+  &:hover {
+    background-color: $secondary-color;
+    transform: translateY(rem(-2));
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  // Petit écran
+  @include small-only {
+    padding: rem(10) rem(18);
+    font-size: rem(12);
+  }
+
+  // Écran moyen
+  @include medium-up {
+    padding: rem(14) rem(28);
+    font-size: rem(15);
+  }
+
+  // Grand écran
+  @include large-up {
+    padding: rem(16) rem(32);
+    font-size: rem(16);
+  }
+}
+
+// Bouton secondaire
+.btn-secondary {
+  padding: rem(12) rem(24);
+  font-size: rem(14);
+  font-weight: 600;
+  border: rem(2) solid $secondary-color;
+  border-radius: rem(6);
+  background-color: transparent;
+  color: $secondary-color;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: rem(1);
+
+  &:hover {
+    background-color: $secondary-color;
+    color: white;
+    transform: translateY(rem(-2));
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  // Petit écran
+  @include small-only {
+    padding: rem(10) rem(18);
+    font-size: rem(12);
+    border-width: rem(1.5);
+  }
+
+  // Écran moyen
+  @include medium-up {
+    padding: rem(14) rem(28);
+    font-size: rem(15);
+    border-width: rem(2);
+  }
+
+  // Grand écran
+  @include large-up {
+    padding: rem(16) rem(32);
+    font-size: rem(16);
+    border-width: rem(2);
+  }
+}
+
+// Bouton tertaire (gradient)
+.btn-tertiary {
+  padding: rem(12) rem(24);
+  font-size: rem(14);
+  font-weight: 600;
+  border: none;
+  border-radius: rem(6);
+  background: linear-gradient(135deg, $primary-color, $secondary-color);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: rem(1);
+  box-shadow: 0 rem(4) rem(12) rgba(78, 97, 246, 0.3);
+
+  &:hover {
+    box-shadow: 0 rem(6) rem(16) rgba(78, 97, 246, 0.4);
+    transform: translateY(rem(-2));
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  // Petit écran
+  @include small-only {
+    padding: rem(10) rem(18);
+    font-size: rem(12);
+    box-shadow: 0 rem(2) rem(8) rgba(78, 97, 246, 0.2);
+  }
+
+  // Écran moyen
+  @include medium-up {
+    padding: rem(14) rem(28);
+    font-size: rem(15);
+    box-shadow: 0 rem(4) rem(12) rgba(78, 97, 246, 0.3);
+  }
+
+  // Grand écran
+  @include large-up {
+    padding: rem(16) rem(32);
+    font-size: rem(16);
+    box-shadow: 0 rem(6) rem(16) rgba(78, 97, 246, 0.4);
+  }
+}

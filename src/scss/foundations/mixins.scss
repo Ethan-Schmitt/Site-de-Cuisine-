@@ -1,0 +1,23 @@
+@use 'variables' as *;
+
+@mixin title {
+  font-size: rem(40);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+@mixin small-only {
+  @media (max-width: $small-breakpoint) {
+    @content;
+  }
+}
+@mixin medium-up {
+  @media (min-width: $medium-breakpoint) {
+    @content;
+  }
+}
+@mixin large-up {
+  @media (min-width: calc($large-breakpoint - 1px)) {
+    @content;
+  }
+}
