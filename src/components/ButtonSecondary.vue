@@ -4,21 +4,21 @@
   </button>
 </template>
 
-<script>
+<script lang="ts">
 export default {
   name: 'ButtonSecondary',
   props: {
     label: {
       type: String,
-      default: 'Bouton'
-    }
+      default: 'Bouton',
+    },
   },
   emits: ['click'],
   methods: {
     handleClick() {
-      this.$emit('click');
-    }
-  }
+      this.$emit('click')
+    },
+  },
 }
 </script>
 

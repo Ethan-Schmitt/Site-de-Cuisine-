@@ -26,7 +26,7 @@
   </div>
 </template>
 
-<script>
+<script lang="ts">
 import ButtonGeneric from './components/ButtonGeneric.vue'
 
 export default {

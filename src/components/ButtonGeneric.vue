@@ -4,26 +4,20 @@
   </button>
 </template>
 
-<script>
-export default {
-  name: 'ButtonGeneric',
-  props: {
-    label: {
-      type: String,
-      default: 'Bouton'
-    },
-    variant: {
-      type: String,
-      default: 'primary',
-      validator: (value) => ['primary', 'secondary', 'tertiary'].includes(value)
-    }
-  },
-  emits: ['click'],
-  methods: {
-    handleClick() {
-      this.$emit('click');
-    }
-  }
+<script setup lang="ts">
+type Variant = 'primary' | 'secondary' | 'tertiary'
+
+const { label, variant } = defineProps<{
+  label?: string
+  variant?: Variant
+}>()
+
+const emit = defineEmits<{
+  (e: 'click'): void
+}>()
+
+function handleClick() {
+  emit('click')
 }
 </script>
 

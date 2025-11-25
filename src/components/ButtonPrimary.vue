@@ -4,21 +4,21 @@
   </button>
 </template>
 
-<script>
+<script lang="ts">
 export default {
   name: 'ButtonPrimary',
   props: {
     label: {
       type: String,
-      default: 'Bouton'
-    }
+      default: 'Bouton',
+    },
   },
   emits: ['click'],
   methods: {
     handleClick() {
-      this.$emit('click');
-    }
-  }
+      this.$emit('click')
+    },
+  },
 }
 </script>
 
@@ -36,7 +36,9 @@ export default {
   background-color: $primary-color;
   color: white;
   cursor: pointer;
-  transition: background-color 0.3s ease, transform 0.2s ease;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
   text-transform: uppercase;
   letter-spacing: rem(1);
 
